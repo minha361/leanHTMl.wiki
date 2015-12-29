@@ -1,5 +1,5 @@
 Welcome to the leanHTMl wiki!
-
+<code>
 <!DOCTYPE html>
 <html>
 <head>
@@ -35,4 +35,5 @@ Welcome to the leanHTMl wiki!
 <button type="button" onclick="myFunction2('Hello world!')">Click Me2!</button>
 </body>
 </html>
+</code>
 
