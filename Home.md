@@ -101,3 +101,4 @@ swfobject.embedSWF("ActionscriptJavascriptCommunication.swf", "swf", "450", "450
 </body>
 </html>
 
+<input type="file" accept=".jpg, .png, .jpeg, .gif, .bmp, .tif, .tiff|images/*">
